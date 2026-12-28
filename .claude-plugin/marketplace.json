@@ -1,0 +1,17 @@
+{
+  "name": "staycloud",
+  "description": "Plugins oficiais da StayCloud para assistentes de IA",
+  "owner": {
+    "name": "StayCloud",
+    "url": "https://staycloud.com"
+  },
+  "plugins": [
+    {
+      "name": "staycloud",
+      "source": "./plugins/staycloud",
+      "description": "Consulte sua conta StayCloud (serviços, VPS, domínios e faturas) pelo Claude Code",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

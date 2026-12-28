@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "staycloud": {
+      "type": "http",
+      "url": "https://core.staycloud.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${STAYCLOUD_PAT}"
+      }
+    }
+  }
+}

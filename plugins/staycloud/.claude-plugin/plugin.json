@@ -1,0 +1,14 @@
+{
+  "name": "staycloud",
+  "displayName": "StayCloud",
+  "version": "1.0.0",
+  "description": "Conecta o Claude Code à sua conta StayCloud pelo MCP oficial: serviços, VPS, domínios e faturas.",
+  "author": {
+    "name": "StayCloud",
+    "url": "https://staycloud.com"
+  },
+  "homepage": "https://core.staycloud.com/v1/docs",
+  "repository": "https://github.com/soureiBR/staycloud-ai",
+  "license": "MIT",
+  "keywords": ["staycloud", "hospedagem", "vps", "dominios", "faturas", "mcp"]
+}
